@@ -1,0 +1,12 @@
+@import "base.css";
+@import "reused.css";
+@import "header.css";
+@import "hero.css";
+@import "about.css";
+@import "departments.css";
+@import "instructor.css";
+@import "cta.css";
+@import "footer.css";
+@import "go-top.css";
+
+@import "media.css";
